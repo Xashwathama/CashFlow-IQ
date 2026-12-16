@@ -1,0 +1,6 @@
+﻿currency,paid_invoice_count,average_days_to_payment,median_days_to_payment,average_days_vs_due_date,late_invoice_count
+AUD,62,30.0,30.0,0.0,0
+CAD,46,30.0,30.0,0.0,0
+EUR,37,30.0,30.0,0.0,0
+GBP,56,30.0,30.0,0.0,0
+USD,56,30.0,30.0,0.0,0

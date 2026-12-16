@@ -1,0 +1,6 @@
+﻿aging_bucket,invoice_count,customer_count,reporting_cutoff
+NOT DUE,443,231,30-06-2026
+01-30 DAYS,191,147,30-06-2026
+31-60 DAYS,126,96,30-06-2026
+61-90 DAYS,51,48,30-06-2026
+90+ DAYS,582,242,30-06-2026

@@ -1,0 +1,91 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Editor and operating-system local files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs, temporary, and backup files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Local database files and dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sqlitedb
+*.dump
+*.bak
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Archived cleanup records are not part of the public repository
+07_Archive/
+08_Portfolio_Package/07_Cleanup_Records/
+.archive/
+
+# Private/raw source data
+02_Source_Data/
+04_Cleaned_Data/
+05_Python_EDA/02_Loaded_Data/
+05_Python_EDA/02_eda/CashFlow_IQ_Phase_4_2/
+
+# Private row-level analytical exports
+05_Python_EDA/03_phase_8_input/02_ar_invoice_reconciliation.csv
+05_Python_EDA/03_phase_8_input/05_customer_ar_concentration.csv
+05_Python_EDA/03_phase_8_input/06_top_20_customer_exposure.csv
+05_Python_EDA/03_phase_8_input/07_customer_behavior_and_exposure.csv
+05_Python_EDA/03_phase_8_input/23_invoice_anomaly_flags.csv
+05_Python_EDA/03_phase_8_input/24_payment_anomaly_flags.csv
+05_Python_EDA/03_phase_8_input/25_dispute_anomaly_flags.csv
+05_Python_EDA/03_phase_8_input/26_customer_anomaly_flags.csv
+05_Python_EDA/05_phase_8_2_outputs/01_AR_invoice_reconciliation_typed.csv
+05_Python_EDA/05_phase_8_2_outputs/03_AR_qualified_only.csv
+05_Python_EDA/05_phase_8_2_outputs/04_AR_restricted_records.csv
+05_Python_EDA/05_phase_8_2_outputs/06_customer_AR_concentration.csv
+05_Python_EDA/05_phase_8_2_outputs/07_top_20_customer_exposure.csv
+05_Python_EDA/05_phase_8_2_outputs/08_customer_behavior_and_exposure.csv
+05_Python_EDA/05_phase_8_2_outputs/QA_23_invoice_anomaly_flags.csv
+05_Python_EDA/06_phase_8_3_outputs/02_AR_collection_priority_queue.csv
+05_Python_EDA/06_phase_8_3_outputs/03_AR_customer_priority_count_analysis.csv
+05_Python_EDA/06_phase_8_3_outputs/04_AR_top_20_customer_priority.csv
+05_Python_EDA/06_phase_8_3_outputs/05_DimCustomer_Qualified.csv
+05_Python_EDA/06_phase_8_3_outputs/08_AR_qualified_exception_register.csv
+05_Python_EDA/06_phase_8_3_outputs/11_FactAR_Qualified_PowerBI.csv
+05_Python_EDA/06_phase_8_3_outputs/QA_independent_overdue_invoices.csv
+
+# Embedded-data report artifacts require owner approval
+*.pbix
+*.pdf
+
+# Power BI local settings and caches
+**/.pbi/localSettings.json
+**/.pbi/editorSettings.json
+**/.pbi/cache.abf
+**/.pbi/*.abf
+
+# Do not ignore all CSV files:
+# sanitized analytical outputs and validation summaries are portfolio evidence.

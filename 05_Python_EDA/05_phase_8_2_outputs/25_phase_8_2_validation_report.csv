@@ -1,0 +1,13 @@
+﻿check,actual,expected,status,note
+AR_INVOICE_DATE_PARSE,12327,12327,PASS,All non-empty invoice dates must parse
+AR_DUE_DATE_PARSE,30965,30965,PASS,All non-empty due dates must parse
+AR_QUALIFIED_DATE_COMPLETENESS,6621,6621,PASS,Every qualified invoice must have both parsed dates
+AR_INVOICE_DATE_SOURCE_COUNT,12327,12327,PASS,Previously observed non-empty invoice-date population
+AR_DUE_DATE_SOURCE_COUNT,30965,30965,PASS,Previously observed non-empty due-date population
+AR_SOURCE_ROW_COUNT,30965,30965,PASS,Exact AR reconciliation export
+AR_UNIQUE_INVOICE_ID,30965,30965,PASS,Invoice ID is the row-level identifier
+AR_QUALIFIED_COUNT,6621,6621,PASS,Exact QUALIFIED classification only
+AR_RESTRICTED_COUNT,24344,24344,PASS,All non-qualified classifications retained
+AR_QUALIFICATION_TOTAL,30965,30965,PASS,Qualification groups reconcile to source population
+AR_QUALIFIED_UNIQUE_INVOICE_ID,6621,6621,PASS,Qualified dataset must contain unique invoice IDs
+RAW_AP_INVOICE_LEVEL_EXPORT,NOT PRESENT,800 invoice rows,LIMITATION,"Current AP exports are summaries, not original invoice-level data"

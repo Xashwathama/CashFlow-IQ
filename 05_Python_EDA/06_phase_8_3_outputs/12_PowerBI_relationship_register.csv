@@ -1,0 +1,4 @@
+﻿from_table,from_column,to_table,to_column,cardinality,cross_filter,active
+DimCustomer_Qualified,customer_id,FactAR_Qualified,customer_id,ONE TO MANY,SINGLE,YES
+DimDate,date,FactAR_Qualified,due_date_parsed,ONE TO MANY,SINGLE,YES
+DimDate,date,FactAR_Qualified,invoice_date_parsed,ONE TO MANY,SINGLE,NO — INACTIVE ALTERNATIVE

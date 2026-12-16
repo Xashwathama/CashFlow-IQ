@@ -1,0 +1,20 @@
+﻿table,column,data_type,definition,restriction
+FactAR_Qualified,invoice_id,Text,Invoice identifier,Unique row identifier
+FactAR_Qualified,customer_id,Text,Customer relationship key,Connect to customer dimension
+FactAR_Qualified,invoice_date_parsed,Date,Invoice date,Inactive date relationship
+FactAR_Qualified,due_date_parsed,Date,Due date,Active date relationship
+FactAR_Qualified,invoice_date_key,Whole number,Invoice date key,YYYYMMDD
+FactAR_Qualified,due_date_key,Whole number,Due date key,YYYYMMDD
+FactAR_Qualified,invoice_amount_numeric,Decimal,Invoice amount,Do not aggregate across unverified currencies
+FactAR_Qualified,applied_amount_numeric,Decimal,Applied amount,Not independently bank-certified cash
+FactAR_Qualified,open_balance_numeric,Decimal,Invoice-level open balance,Do not aggregate across unverified currencies
+FactAR_Qualified,days_past_due,Whole number,Days relative to 2026-06-30,Fixed reporting cutoff
+FactAR_Qualified,aging_bucket,Text,Aging category,Sort by aging_bucket_sort
+FactAR_Qualified,aging_bucket_sort,Whole number,Aging sort order,0 to 4
+FactAR_Qualified,overdue_flag,Boolean,Overdue positive-open invoice,Not a cash collection measure
+FactAR_Qualified,collection_priority,Text,Count-based priority,P1 to P4; not monetary risk
+DimCustomer_Qualified,customer_id,Text,Customer key,Unique dimension key
+DimCustomer_Qualified,qualified_invoice_count,Whole number,Qualified invoice count,Customer attribute
+DimDate,date,Date,Calendar date,Use for due-date and invoice-date analysis
+DimDate,date_key,Whole number,Calendar date key,YYYYMMDD
+DimDate,year_month,Text,Year and month,Sort by year_month_sort

@@ -1,0 +1,28 @@
+﻿dataset,rows,grain,permitted_use,restriction
+06_customer_AR_concentration.csv,295,Customer-level open AR concentration,Descriptive customer analysis,Do not add to top-20 exposure or invoice fact
+07_top_20_customer_exposure.csv,20,Top 20 customer exposure subset,Descriptive customer analysis,Overlaps customer concentration; do not add totals
+08_customer_behavior_and_exposure.csv,300,One row per customer,Descriptive customer analysis,"Payment amounts are operational records, not bank-certified receipts"
+09_customer_segment_summary.csv,3,One row per customer segment,Descriptive customer analysis,Summary grain; do not join to invoice rows as a fact table
+10_monthly_payment_trend.csv,18,Month,Operational collections and dispute analysis,Descriptive operational payment trend only
+11_unapplied_payment_summary.csv,1,One summary row,Operational collections and dispute analysis,Unapplied operational payment analysis; not bank settlement
+12_remittance_quality_summary.csv,4,Remittance quality category,Operational collections and dispute analysis,Descriptive remittance quality only
+13_monthly_application_summary.csv,18,Month,Operational collections and dispute analysis,Application activity; not bank-confirmed cash receipts
+14_payment_allocation_summary.csv,19314,One row per operational payment ID,Operational collections and dispute analysis,Not the 300-row FLI payment ledger
+15_collection_outcome_summary.csv,20,Activity type and outcome,Operational collections and dispute analysis,Collection activity analysis
+16_collection_analyst_activity.csv,15,One row per analyst,Operational collections and dispute analysis,Operational activity analysis
+17_promise_to_pay_summary.csv,2,Promise status,Operational collections and dispute analysis,Promise tracking; not proof of payment
+18_dispute_reason_analysis.csv,15,Dispute reason,Operational collections and dispute analysis,Descriptive dispute analysis
+19_dispute_status_analysis.csv,2,Dispute status,Operational collections and dispute analysis,Descriptive dispute analysis
+20_dispute_resolution_summary.csv,1,One summary row,Operational collections and dispute analysis,Missing resolution dates remain unresolved
+21_AP_currency_status_summary.csv,15,Currency + invoice status,AP descriptive reporting,Gross invoice face value only; do not combine currencies
+22_AP_vendor_summary.csv,75,Vendor + currency + status,AP descriptive reporting,Gross invoice face value only; summary grain
+23_AP_payment_timing_by_currency.csv,5,Currency,AP descriptive reporting,Descriptive timing only; not DPO or cash payment evidence
+QA_23_invoice_anomaly_flags.csv,24417,Anomaly-flagged records,Investigation and exception review,A flag does not automatically mean exclusion or invalidity
+QA_24_payment_anomaly_flags.csv,622,Anomaly-flagged records,Investigation and exception review,A flag does not automatically mean exclusion or invalidity
+QA_25_dispute_anomaly_flags.csv,18,Anomaly-flagged records,Investigation and exception review,A flag does not automatically mean exclusion or invalidity
+QA_26_customer_anomaly_flags.csv,4,Anomaly-flagged records,Investigation and exception review,A flag does not automatically mean exclusion or invalidity
+01_AR_invoice_reconciliation_typed.csv,30965,One row per invoice,Full AR structural and reconciliation analysis,Date-dependent analysis restricted to qualified records
+02_AR_qualification_profile.csv,5,One row per qualification category,AR population quality profile,Not an invoice-level fact table
+03_AR_qualified_only.csv,6621,One row per qualified invoice,Qualified AR date analysis,Not the total company AR population
+04_AR_restricted_records.csv,24344,One row per non-qualified invoice,Exception investigation,Do not use for qualified date-dependent analysis
+05_AR_balance_arithmetic_QA.csv,5,Qualification + arithmetic check,Invoice balance arithmetic QA,Not evidence of bank settlement or cash receipt

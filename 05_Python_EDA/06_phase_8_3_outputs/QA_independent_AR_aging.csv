@@ -1,0 +1,6 @@
+aging_bucket,invoice_count,customer_count
+01-30 DAYS,191,191
+31-60 DAYS,126,126
+61-90 DAYS,51,51
+90+ DAYS,582,582
+NOT DUE,443,443

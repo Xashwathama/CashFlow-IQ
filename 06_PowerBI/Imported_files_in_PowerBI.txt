@@ -1,0 +1,12 @@
+CSV file	                        Power BI query name		Purpose
+02_ar_invoice_reconciliation.csv	FactAR				Invoice-level AR
+07_customer_behavior_and_exposure.csv	CustomerRaw			Customer attributes and snapshot
+09_monthly_payment_trend.csv		AggMonthlyPayments		Monthly payment trends
+10_unapplied_payment_summary.csv	AggUnappliedPayments		Unapplied payment KPIs
+13_payment_allocation_summary.csv	PaymentAllocationSummary	Payment allocation analysis
+14_collection_outcome_summary.csv	AggCollectionOutcomes		Collection outcomes
+17_dispute_reason_analysis.csv		AggDisputeReasons		Dispute reasons
+20_ap_currency_status_summary.csv	AggAPCurrencyStatus		AP by currency and status
+21_ap_vendor_summary.csv		AggAPVendor			Vendor analysis
+22_ap_payment_timing_by_currency.csv	AggAPTiming			AP payment timing
+27_kpi_readiness_register.csv		KPIReadiness			KPI certification register

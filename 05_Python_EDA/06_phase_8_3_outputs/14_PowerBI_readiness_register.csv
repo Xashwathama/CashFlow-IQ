@@ -1,0 +1,11 @@
+﻿area,status,dataset,permitted_use,restriction
+Qualified AR fact,READY,11_FactAR_Qualified_PowerBI.csv,Qualified invoice-level descriptive analysis,"6,621 qualified invoices only"
+Customer dimension,READY,05_DimCustomer_Qualified.csv,Customer-level invoice counts,No additional customer attributes supplied
+Date dimension,READY,06_DimDate.csv,Invoice and due-date filtering,Due date active; invoice date inactive
+AR aging,READY — COUNT BASED,01_AR_aging_count_summary.csv,Qualified positive-open invoice aging counts,Reporting cutoff 2026-06-30
+Collection priority,READY — COUNT BASED,02_AR_collection_priority_queue.csv,Prioritize overdue invoices by aging,Not monetary exposure or verified cash collection
+Customer monetary concentration,BLOCKED,AR reconciliation source,No approved cross-currency monetary aggregation,Currency column absent from AR reconciliation export
+DSO / DPO / DIO / CCC,BLOCKED,Phase 7.5 KPI eligibility register,None,Financial evidence certification does not permit these KPIs
+Operating cash flow,BLOCKED,Phase 7.5 KPI eligibility register,None,Bank and payment evidence not certified
+AP invoice-level analysis,BLOCKED,AP source export,Summary-level descriptive reporting only,Raw 800-row invoice-level export not supplied to Phase 8
+Anomaly investigation,READY — INVESTIGATION ONLY,10_anomaly_flag_inventory.csv,Exception investigation,Flags are not automatic exclusions

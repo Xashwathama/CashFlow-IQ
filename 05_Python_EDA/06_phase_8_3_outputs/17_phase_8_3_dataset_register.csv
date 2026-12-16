@@ -1,0 +1,16 @@
+﻿filename,description,row_count,file_exists,permitted_use
+01_AR_aging_count_summary.csv,Qualified positive-open AR aging counts,5,True,Count-based reporting
+02_AR_collection_priority_queue.csv,Overdue invoice collection queue,950,True,Count-based operational prioritization
+03_AR_customer_priority_count_analysis.csv,Customer-level overdue invoice counts,295,True,Count-based customer prioritization
+04_AR_top_20_customer_priority.csv,Top 20 customers by count-based priority,20,True,Investigation and prioritization
+05_DimCustomer_Qualified.csv,Qualified customer dimension,300,True,Power BI dimension
+06_DimDate.csv,Calendar date dimension,582,True,Power BI dimension
+07_AR_monthly_invoice_count_trend.csv,Monthly qualified invoice counts,18,True,Descriptive trend analysis
+08_AR_qualified_exception_register.csv,Qualified AR exception records,124,True,Investigation only
+09_AR_balance_position_profile.csv,AR balance classification counts,4,True,Data quality profile
+10_anomaly_flag_inventory.csv,Existing anomaly file inventory,4,True,Investigation only
+11_FactAR_Qualified_PowerBI.csv,Qualified invoice-level AR fact,6621,True,Power BI fact table
+12_PowerBI_relationship_register.csv,Power BI relationship definitions,3,True,Model configuration
+13_PowerBI_field_dictionary.csv,Power BI field definitions,19,True,Model documentation
+14_PowerBI_readiness_register.csv,Power BI readiness and restrictions,10,True,Governance
+15_phase_8_3_validation_report.csv,Phase 8.3 validation results,17,True,Quality certification

@@ -1,0 +1,38 @@
+{
+    "phase": "8.3 FINAL",
+    "run_timestamp": "2026-12-08T21:18:17",
+    "reporting_cutoff": "2026-06-30",
+    "qualified_ar_rows": 6621,
+    "positive_open_invoice_count": 1393,
+    "overdue_invoice_count": 950,
+    "p1_collection_queue_count": 582,
+    "customer_count": 300,
+    "customers_with_positive_open_ar": 295,
+    "collection_queue_rows": 950,
+    "exception_rows": 124,
+    "aging_bucket_invoice_counts": {
+        "NOT DUE": 443,
+        "01-30 DAYS": 191,
+        "31-60 DAYS": 126,
+        "61-90 DAYS": 51,
+        "90+ DAYS": 582
+    },
+    "currency_aggregation": "BLOCKED \u2014 currency field absent",
+    "monetary_concentration": "NOT CALCULATED",
+    "dso_dpo_dio_ccc": "BLOCKED",
+    "operating_cash_flow": "BLOCKED",
+    "validation_review_count": 0,
+    "validation_status": "PASS",
+    "important_restrictions": [
+        "Only qualified AR records used for date-dependent analysis",
+        "Reporting cutoff fixed at 2026-06-30",
+        "No unverified currency aggregation",
+        "No DSO, DPO, DIO or CCC",
+        "No operating cash flow",
+        "No bank settlement inference",
+        "Anomaly flags do not automatically exclude records",
+        "Customer priority is count-based, not monetary risk scoring",
+        "Applied amounts are not independently bank-certified cash",
+        "AP invoice-level analysis remains blocked without raw invoice export"
+    ]
+}

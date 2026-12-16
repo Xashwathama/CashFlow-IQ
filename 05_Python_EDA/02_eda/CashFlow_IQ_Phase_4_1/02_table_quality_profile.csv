@@ -1,0 +1,15 @@
+table_name,rows,columns,duplicate_rows,missing_cells,missing_percentage,primary_key_columns,primary_key_nulls,duplicate_primary_keys
+customers,300,8,0,0,0.0,customer_id,0,0
+invoices,30965,7,0,30468,14.06,invoice_id,0,0
+collection_activity,6698,8,0,4655,8.69,activity_id,0,0
+disputes,1723,8,0,746,5.41,dispute_id,0,0
+dim_date,636,11,0,0,0.0,date_key,0,0
+payments,19314,8,0,0,0.0,payment_id,0,0
+payment_applications,32184,5,0,0,0.0,application_id,0,0
+ap_supplementary,800,9,0,543,7.54,apid,0,0
+fli_accounts,100,5,0,0,0.0,account_id,0,0
+fli_sales_invoices,250,5,0,0,0.0,invoice_id,0,0
+fli_vendor_bills,200,5,0,0,0.0,bill_id,0,0
+fli_payments,300,7,0,67,3.19,payment_id,0,0
+fli_bank_statements,150,6,0,0,0.0,transaction_id,0,0
+fli_financial_adjustments,100,5,0,0,0.0,adjustment_id,0,0

@@ -1,0 +1,18 @@
+﻿check,actual,expected,status,note
+QUALIFIED_AR_ROWS,6621,6621,PASS,Qualified AR source population
+POSITIVE_OPEN_INVOICE_COUNT,1393,1393,PASS,Independently reproduced positive-open population
+OVERDUE_INVOICE_COUNT,950,950,PASS,Positive-open invoices overdue at 2026-06-30
+P1_COLLECTION_QUEUE_COUNT,582,582,PASS,90+ days overdue positive-open invoices
+AGING_BUCKET_RECONCILIATION,1393,1393,PASS,All positive-open invoices assigned to exactly one bucket
+AGING_BUCKET_BENCHMARKS,"{""01-30 DAYS"": 191, ""31-60 DAYS"": 126, ""61-90 DAYS"": 51, ""90+ DAYS"": 582, ""NOT DUE"": 443}","{""01-30 DAYS"": 191, ""31-60 DAYS"": 126, ""61-90 DAYS"": 51, ""90+ DAYS"": 582, ""NOT DUE"": 443}",PASS,Invoice counts independently reproduced by bucket
+CUSTOMER_DIMENSION_UNIQUENESS,300,300,PASS,One row per customer
+CUSTOMER_DIMENSION_ROW_COUNT,300,300,PASS,Qualified customer population
+FACT_INVOICE_ID_UNIQUENESS,6621,6621,PASS,One row per qualified invoice
+CUSTOMER_FOREIGN_KEY_COVERAGE,0,0,PASS,Every fact customer must exist in customer dimension
+DATE_DIMENSION_UNIQUENESS,582,582,PASS,One row per calendar date
+INVOICE_DATE_KEY_COVERAGE,0,0,PASS,Every invoice date must exist in date dimension
+DUE_DATE_KEY_COVERAGE,0,0,PASS,Every due date must exist in date dimension
+COLLECTION_QUEUE_ROW_COUNT,950,950,PASS,Queue contains all overdue positive-open invoices
+COLLECTION_QUEUE_ID_MATCH,0,0,PASS,Queue invoice IDs exactly match overdue fact population
+QUALIFIED_DATE_COMPLETENESS,0,0,PASS,No missing parsed dates in qualified population
+BALANCE_PROFILE_RECONCILIATION,6621,6621,PASS,Balance categories reconcile to qualified fact population

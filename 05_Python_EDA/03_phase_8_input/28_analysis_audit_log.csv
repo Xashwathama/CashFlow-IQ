@@ -1,0 +1,50 @@
+﻿status,message
+INFO,Saved 00_phase_41_quality_reference.csv (14 rows)
+INFO,Saved 00_phase_41_outlier_reference.csv (34 rows)
+INFO,Loading customers
+INFO,Loading invoices
+INFO,Loading collection_activity
+INFO,Loading disputes
+INFO,Loading payments
+INFO,Loading payment_applications
+INFO,Loading ap_supplementary
+INFO,Saved 01_ar_qualification_summary.csv (5 rows)
+INFO,"Saved 02_ar_invoice_reconciliation.csv (30,965 rows)"
+INFO,Saved 03_ar_aging_summary.csv (5 rows)
+INFO,Saved chart 01_ar_aging.png
+INFO,Saved 04_ar_overdue_exposure.csv (1 rows)
+INFO,Saved 05_customer_ar_concentration.csv (295 rows)
+INFO,Saved 06_top_20_customer_exposure.csv (20 rows)
+INFO,Saved chart 02_top_customer_ar.png
+INFO,Saved 07_customer_behavior_and_exposure.csv (300 rows)
+INFO,Saved 08_customer_segment_summary.csv (3 rows)
+INFO,Saved chart 03_segment_ar.png
+INFO,Saved 09_monthly_payment_trend.csv (18 rows)
+INFO,Saved chart 04_monthly_payments.png
+INFO,Saved 10_unapplied_payment_summary.csv (1 rows)
+INFO,Saved 11_remittance_quality_summary.csv (4 rows)
+INFO,Saved 12_monthly_application_summary.csv (18 rows)
+INFO,"Saved 13_payment_allocation_summary.csv (19,314 rows)"
+INFO,Saved 14_collection_outcome_summary.csv (20 rows)
+INFO,Saved 15_collection_analyst_activity.csv (15 rows)
+INFO,Saved 16_promise_to_pay_summary.csv (2 rows)
+INFO,Saved chart 05_collection_outcomes.png
+INFO,Saved 17_dispute_reason_analysis.csv (15 rows)
+INFO,Saved 18_dispute_status_analysis.csv (2 rows)
+INFO,Saved 19_dispute_resolution_summary.csv (1 rows)
+INFO,Saved chart 06_dispute_reasons.png
+INFO,Saved 20_ap_currency_status_summary.csv (15 rows)
+INFO,Saved 21_ap_vendor_summary.csv (75 rows)
+INFO,Saved 22_ap_payment_timing_by_currency.csv (5 rows)
+INFO,"Saved 23_invoice_anomaly_flags.csv (24,417 rows)"
+INFO,Saved 24_payment_anomaly_flags.csv (622 rows)
+INFO,Saved 25_dispute_anomaly_flags.csv (18 rows)
+INFO,Saved 26_customer_anomaly_flags.csv (4 rows)
+INFO,Saved 27_kpi_readiness_register.csv (8 rows)
+ASSUMPTION,AR analysis uses 2026-06-30 as the historical cutoff because the core dataset coverage ends on this date.
+ASSUMPTION,"Missing invoice dates, future invoice dates, invalid date sequences and overapplied invoices are excluded from qualified open AR analysis and separately reported."
+LIMITATION,Qualified AR is not total company-wide AR. Do not label the qualified snapshot as total receivables.
+LIMITATION,AP supplementary partial invoice balances cannot be calculated exactly because paid amounts are not supplied.
+LIMITATION,Collection promise dates are not proof of actual payment.
+LIMITATION,"No DSO, DPO, DIO, CCC or operating cash flow certification."
+LIMITATION,Financial-ledger tables are not used to certify KPIs or bank-confirmed settlements.

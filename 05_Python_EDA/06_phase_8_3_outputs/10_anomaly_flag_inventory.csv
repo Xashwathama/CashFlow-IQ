@@ -1,0 +1,5 @@
+﻿dataset,row_count,column_count,permitted_use,automatic_exclusion
+QA_23_invoice_anomaly_flags.csv,24417,9,Investigation only,NO
+QA_24_payment_anomaly_flags.csv,622,10,Investigation only,NO
+QA_25_dispute_anomaly_flags.csv,18,11,Investigation only,NO
+QA_26_customer_anomaly_flags.csv,4,19,Investigation only,NO

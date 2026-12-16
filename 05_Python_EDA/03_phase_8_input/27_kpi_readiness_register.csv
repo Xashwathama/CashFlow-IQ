@@ -1,0 +1,9 @@
+﻿metric,readiness,reason
+Qualified overdue AR,QUALIFIED / LIMITED,Qualified invoice population only; not total company AR.
+DSO,NOT CERTIFIED,Average AR and validated credit-sales basis not established.
+AP payment timing,DESCRIPTIVE ONLY,Use AP supplementary data by currency; uniform timing warrants caution.
+DPO,NOT AVAILABLE,Average AP balance and validated purchases/COGS unavailable.
+DIO,NOT AVAILABLE,Inventory and COGS basis unavailable.
+CCC,NOT AVAILABLE,"DSO, DPO and DIO are not all certified."
+Operating cash flow,NOT CERTIFIED,Bank signs and balance movements not validated.
+Bank-confirmed settlement,NOT CERTIFIED,Do not treat fli_payments as bank-confirmed settlement evidence.

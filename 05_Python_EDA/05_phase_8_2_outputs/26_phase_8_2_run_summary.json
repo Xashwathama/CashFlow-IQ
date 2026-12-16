@@ -1,0 +1,29 @@
+{
+    "phase": "8.2",
+    "run_timestamp": "2026-12-08T20:50:05",
+    "script_path": "05_Python_EDA/01_scripts/Phase_8_2_Preparation.py",
+    "input_folder": "05_Python_EDA/03_phase_8_input",
+    "output_folder": "05_Python_EDA/05_phase_8_2_outputs",
+    "ar_source_rows": 30965,
+    "ar_qualified_rows": 6621,
+    "ar_restricted_rows": 24344,
+    "ar_unique_invoice_ids": 30965,
+    "qualification_categories": 5,
+    "invoice_date_source_count": 12327,
+    "invoice_date_parsed_count": 12327,
+    "due_date_source_count": 30965,
+    "due_date_parsed_count": 30965,
+    "qualified_records_with_both_dates": 6621,
+    "date_parsing_status": "PASS",
+    "overall_qa_status": "PASS",
+    "important_restrictions": [
+        "No DSO, DPO, DIO or CCC calculation",
+        "No operating cash flow calculation",
+        "No cross-currency aggregation",
+        "No bank settlement inference",
+        "No automatic deletion of anomaly flags",
+        "Customer and invoice grains remain separate",
+        "AP summary data is not treated as invoice-level data",
+        "Operational payment data is not bank-certified cash"
+    ]
+}
