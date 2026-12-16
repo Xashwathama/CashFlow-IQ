@@ -3,10 +3,10 @@
 ## A. Repository Details
 
 - Repository name: `CashFlow-IQ`
-- GitHub URL: **Not created yet**
+- GitHub URL: **Not created; GitHub authentication is unavailable**
 - Visibility: `PUBLIC`
 - Main branch: `main`
-- Commit hash: **Pending initial commit**
+- Commit hash: `75f9ebb`
 
 ## B. Cleanup
 
@@ -14,7 +14,7 @@
 - The original `.git` directory was renamed under `.archive/` instead of deleted.
 - Timestamped private originals and private report binaries were quarantined under `.archive/`.
 - Private raw, loaded, invoice-level, customer-level, queue, PBIX, and PDF artifacts were excluded from staging.
-- Existing MIT license text was quarantined because ownership/distribution approval was not established.
+- MIT license text was restored after owner approval.
 - Public documentation was reviewed and the root README/license statement was corrected.
 - `.gitignore` was expanded for private data, report artifacts, caches, environment files, and archive data.
 
@@ -25,7 +25,7 @@
 - 159 public files are staged.
 - No private-path candidate appears in staged-file screening.
 - Original private Git history is not configured as a remote or publication history.
-- Credential helper `manager` is configured locally, but GitHub CLI is unavailable.
+- Credential helper `manager` is configured locally, but GitHub CLI is unavailable and no authenticated repository-creation credential could be obtained automatically.
 
 ## D. Validation
 
@@ -39,12 +39,12 @@
 
 ## E. Remaining Manual Tasks
 
-- Approve the GitHub account owner and public repository creation.
-- Confirm whether the existing MIT license text may be published.
+- Complete GitHub authentication for account `Xashwathama`, then create and push the public repository.
+- Authenticate with a method that grants repository creation, or create `https://github.com/Xashwathama/CashFlow-IQ` through the GitHub website and push this local `main` branch.
 - Run MySQL validation in an available database environment.
 - Run Power BI Desktop refresh and interaction testing.
 - Install project dependencies in an authorized environment and rerun Pandas scripts.
 
 ## F. Final Status
 
-**DEPLOYMENT BLOCKED — waiting for repository owner/approval and GitHub authentication method.**
+**DEPLOYMENT BLOCKED — owner approved, but GitHub authentication/repository creation remains unavailable in this session.**
